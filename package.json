@@ -1,0 +1,26 @@
+{
+  "name": "ineffa-whatsapp-bot",
+  "version": "1.1.0",
+  "description": "Bot WhatsApp conversationnel avec la personnalité d'Ineffa (Genshin Impact), propulsé par Gemini avec rotation de 5 clés API, mémoire adaptative et esprit critique, tâches et rappels, assistance bureautique, stickers, maths et gestion de groupe.",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "start:pairing": "node src/index.js --pairing",
+    "start:qr": "node src/index.js --qr",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check src/index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@whiskeysockets/baileys": "^6.7.18",
+    "dotenv": "^16.4.7",
+    "mathjs": "^14.2.1",
+    "node-webpmux": "^3.2.1",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

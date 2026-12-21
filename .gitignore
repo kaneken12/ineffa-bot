@@ -1,0 +1,10 @@
+node_modules/
+.env
+auth_info/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/tmp/
+stickers/*/*
+!stickers/*/.gitkeep
+*.log
